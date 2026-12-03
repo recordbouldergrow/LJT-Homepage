@@ -11,7 +11,7 @@ repository               : "recordbouldergrow/LJT-Homepage"
 
 # Site Author
 author:
-  avatar           : "profile.png"
+  avatar           :
   name             : "Junteng Liu"
   pronouns         :
   bio              : "First-year PhD candidate at HKUST NLP Group"
@@ -62,7 +62,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : og-image.png
+og_image                 :
 og_description           :
 social:
   type                   :
